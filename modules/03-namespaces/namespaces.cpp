@@ -41,7 +41,7 @@ namespace Logger {
 }
 
 int main() {
-    // Accessing functions and variables using the scope resolution operator (::)
+    // Access functions and variables using the scope resolution operator (::)
     MyApp::display();
     MyApp::showInfo();
     MyApp::greetUser("Cristian");

@@ -14,7 +14,8 @@ int main() {
     if (getcwd(cwd.data(), cwd.size()) != nullptr) {
         std::cout << "Current directory: " << cwd.data() << '\n';
     } else {
-        std::cerr << "Error getting current directory: " << std::strerror(errno) << '\n';
+        std::cerr << "Error getting current directory: "
+                  << std::strerror(errno) << '\n';
         return 1;
     }
 
@@ -25,7 +26,8 @@ int main() {
         std::cout << "Kernel: " << sysInfo.release << '\n';
         std::cout << "Architecture: " << sysInfo.machine << '\n';
     } else {
-        std::cerr << "Error getting system info: " << std::strerror(errno) << '\n';
+        std::cerr << "Error getting system info: " << std::strerror(errno)
+                  << '\n';
         return 1;
     }
 

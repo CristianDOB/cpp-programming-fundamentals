@@ -23,7 +23,8 @@ int main() {
     std::cout << "Enter your age: ";
     std::cin >> userAge;
 
-    std::cout << "Hello, " << userName << "! You are " << userAge << " years old.\n";
+    std::cout << "Hello, " << userName << "! You are " << userAge
+              << " years old.\n";
 
     return 0;
 }
